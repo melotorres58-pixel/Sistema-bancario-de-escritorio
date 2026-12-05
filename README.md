@@ -52,6 +52,6 @@ El código fuente ([sistema_bancario.py](sistema_bancario.py)) está estructurad
 ## Contenido del Repositorio
 
 * [sistema_bancario.py](sistema_bancario.py) — Código fuente principal de la aplicación.
-* [schema_2.sql](schema_2.sql) — Script SQL comentado con la estructura de tablas y llaves foráneas.
+* [schema.sql](schema.sql) — Script SQL comentado con la estructura de tablas y llaves foráneas.
 * [manual y guia.md](manual%20y%20guia.md) — Guía detallada de instalación (Consola y PyCharm) y manual de usuario paso a paso.
 * [Evidencia de Pruebas.pdf](Evidencia%20de%20Pruebas.pdf) — Documentación con capturas de pantalla de los 6 casos de prueba mínimos ejecutados.
